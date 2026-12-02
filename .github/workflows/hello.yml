@@ -9,7 +9,7 @@ on:
 jobs:
   # First Job
   say-hello:
-    runs-on: ubuntu:latest       # creates an ephemeral container with ubuntu running
+    runs-on: ubuntu-latest       # creates an ephemeral container with ubuntu running
     steps: 
       - name: Say hello to everyone!
         run: echo "Hello World"
